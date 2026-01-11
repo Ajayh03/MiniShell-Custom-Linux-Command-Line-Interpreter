@@ -1,0 +1,39 @@
+NAME : Ajay H
+START_DATE : 23-12-2025
+END_DATE : 31-12-2025
+TITLE : MINISHELL
+
+DESCRIPTION:
+    Mini-Shell (msh) is a minimalistic Linux command-line shell developed to understand core
+    operating system concepts such as process creation, command execution, signal handling,
+    job control, inter-process communication, and environment variable handling. The shell
+    provides an interactive prompt (minishell$:) which can be customized using the PS1 environment
+    variable. It supports execution of external commands using fork() and execvp(), with proper
+    parent-child synchronization using wait(). The project implements essential shell features
+    including built-in commands (cd, pwd, exit), special shell variables ($?, $$, $SHELL),
+    foreground and background process execution, and job control using bg, fg, and jobs. Signal
+    handling is implemented to manage user interrupts (Ctrl-C) and process suspension (Ctrl-Z).
+    Additionally, the shell supports multiple command pipelines using UNIX pipes, enabling
+    inter-process communication for commands such as ls | wc and ls -l /dev | grep tty | wc -l.
+    This project demonstrates practical usage of Linux system calls and provides hands-on
+    experience in building a functional command interpreter.
+
+SAMPLE INPUT/OUTPUT:
+
+1. LI-PROJECT-1:Minishell$: ls
+a.out  commands.c  ext_commands.txt  header.h  main.c  scan_input.c
+
+2. LI-PROJECT-1:Minishell$: ls -l
+total 48
+-rwxr-xr-x 1 ajayh ajayh 22288 Jan  4 22:06 a.out
+-rw-r--r-- 1 ajayh ajayh  4268 Jan  2 07:16 commands.c
+-rw-r--r-- 1 ajayh ajayh  1151 Dec 29 21:11 ext_commands.txt
+-rw-r--r-- 1 ajayh ajayh  1042 Jan  2 06:40 header.h
+-rw-r--r-- 1 ajayh ajayh   145 Jan  2 06:24 main.c
+-rw-r--r-- 1 ajayh ajayh  1983 Jan  4 21:44 scan_input.c
+
+3. LI-PROJECT-1:Minishell$: pwd
+/home/ajayh/Minishell
+
+4.LI-PROJECT-1:Minishell$: echo $?
+0
